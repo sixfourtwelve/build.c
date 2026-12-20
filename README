@@ -8,7 +8,7 @@ pleae look into : https://xt9y.de/c.html
 
 Benchmarks are published as a release after CI is done
 
-install --> git clone ... && cd C-BuildSystem && make && sudo make install
+install --> git clone ... && cd ... && make && sudo make install
 init    --> c init
 build   --> c build
 run     --> c run
